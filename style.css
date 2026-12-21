@@ -1,0 +1,9 @@
+@charset "UTF-8";
+
+h1 {
+    text-align: center;
+    font-size: 30px;
+    margin: 20px;
+    font-weight: bold;
+    color: aquamarine;
+}
